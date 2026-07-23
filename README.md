@@ -214,7 +214,7 @@ The dashboard summarizes the full pipeline — data cleaning, model building, an
 - **Fraud Rate:** 0.167%
 - **Avg Fraud Amount:** $123.87
 
-![Overview](screenshots/S1.png)
+(screenshots/S1.png)
 
 ---
 
