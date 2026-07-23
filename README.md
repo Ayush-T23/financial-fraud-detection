@@ -192,7 +192,10 @@ Open and run: 02_Model_Building.ipynb      → generates fraud_model.pkl, scaler
 
 ### 5. Launch the dashboard
 ```bash
-streamlit run app.py ```bash
+streamlit run app.py
+```
+
+---
 
 # AMDOX Technologies — Financial Fraud Detection Dashboard
 
@@ -214,7 +217,7 @@ The dashboard summarizes the full pipeline — data cleaning, model building, an
 - **Fraud Rate:** 0.167%
 - **Avg Fraud Amount:** $123.87
 
-(screenshots/S1.png)
+![Overview](screenshots/S1.png)
 
 ---
 
@@ -252,8 +255,6 @@ Score any transaction in real time using the trained XGBoost model — either by
 1. **Data Cleaning & EDA** — `01_Data_Cleaning_EDA.ipynb`
 2. **Model Building** — `02_Model_Building.ipynb` · XGBoost + SMOTE
 3. **Dashboard** — `app.py` · Streamlit · Amdox Brand
-
-```
 
 ---
 
