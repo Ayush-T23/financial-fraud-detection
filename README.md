@@ -192,7 +192,7 @@ Open and run: 02_Model_Building.ipynb      → generates fraud_model.pkl, scaler
 
 ### 5. Launch the dashboard
 ```bash
-streamlit run app.py
+streamlit run app.py ```bash
 
 # AMDOX Technologies — Financial Fraud Detection Dashboard
 
