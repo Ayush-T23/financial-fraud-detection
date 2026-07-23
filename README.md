@@ -193,6 +193,66 @@ Open and run: 02_Model_Building.ipynb      → generates fraud_model.pkl, scaler
 ### 5. Launch the dashboard
 ```bash
 streamlit run app.py
+
+# AMDOX Technologies — Financial Fraud Detection Dashboard
+
+Real-time fraud visualization, model analytics, and transaction scoring, built by Amdox Technologies.
+
+**Project:** AMX-DS-2026
+**Dataset:** ULB Credit Card Fraud
+**Model:** XGBoost + SMOTE
+**Stack:** Python, Streamlit
+
+---
+
+## Overview
+
+The dashboard summarizes the full pipeline — data cleaning, model building, and deployment — alongside headline fraud statistics and the legitimate/fraud class split.
+
+- **Total Transactions:** 283,726
+- **Fraudulent:** 473
+- **Fraud Rate:** 0.167%
+- **Avg Fraud Amount:** $123.87
+
+![Overview](screenshots/S1.png)
+
+---
+
+## Exploratory Data Analysis
+
+Interactive EDA covering transaction amount distributions, time-based patterns, and feature correlations, with an adjustable display cap for outlier control.
+
+![Exploratory Data Analysis](screenshots/S2.png)
+
+---
+
+## Model Performance
+
+Metrics computed on the held-out test set (20%, stratified), including the confusion matrix and ROC curve.
+
+- **ROC-AUC:** 0.9684
+- **PR-AUC:** 0.8022
+- **Fraud Recall:** 81.1%
+- **Fraud Precision:** 51.0%
+
+![Model Performance](screenshots/S3.png)
+
+---
+
+## Live Transaction Prediction
+
+Score any transaction in real time using the trained XGBoost model — either by drawing a random sample from the dataset or via manual entry.
+
+![Live Transaction Prediction](screenshots/S4.png)
+
+---
+
+## Pipeline
+
+1. **Data Cleaning & EDA** — `01_Data_Cleaning_EDA.ipynb`
+2. **Model Building** — `02_Model_Building.ipynb` · XGBoost + SMOTE
+3. **Dashboard** — `app.py` · Streamlit · Amdox Brand
+
 ```
 
 ---
